@@ -1,0 +1,6 @@
+{
+  "name": "صانع تهاني العيد",
+  "description": "تطبيق متكامل لإنشاء ومشاركة بطاقة تهنئة العيد بشكل احترافي مع رفع الصور واختيار قوالب وموسيقى الخلفية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
